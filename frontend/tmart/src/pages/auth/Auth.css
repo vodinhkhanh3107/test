@@ -1,0 +1,129 @@
+.auth {
+  width: 80%;
+  /* text-align: center; */
+  margin: auto;
+  padding: 30px;
+}
+
+.auth-header {
+  width: 50%;
+  text-align: center;
+  margin: 30px auto;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.auth-header .auth-login,
+.auth-header .auth-register {
+  width: 50%;
+  position: relative;
+  padding: 10px 15px;
+}
+
+.auth-header a {
+  text-decoration: none;
+  margin: 10px 15px;
+  color: var(--color-2);
+  padding: 10px 30px;
+  /* position: relative; */
+}
+
+.auth-header a:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  transition: all 0.3s ease;
+  background-color: var(--color-2);
+}
+
+.auth-header a:hover:before {
+  width: 100%;
+}
+
+.auth-login .line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  transition: all 0.3s ease;
+  background-color: var(--color-2);
+  margin-bottom: 0;
+}
+
+.auth-register .line {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 1px;
+  transition: all 0.3s ease;
+  background-color: var(--color-2);
+  margin-bottom: 0;
+}
+
+.register form,
+.login form {
+  margin: 20px 16rem;
+}
+
+.register form label,
+.login form label {
+  display: block;
+}
+
+.register form input,
+.login form input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  height: 48px;
+  transition: all 0.3s linear;
+}
+
+.register form input:focus,
+.login form input:focus {
+  transition: all 0.3s linear;
+  outline: 1px solid var(--color-2);
+  box-shadow: rgba(0, 100, 0, 0.2) 0px 7px 29px 0px;
+}
+
+.register form button.no-disable,
+.login form button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+
+.register form button:hover,
+.login form button:hover {
+  background-color: var(--color-2);
+  color: white;
+}
+
+.register form button.disable {
+  cursor: no-drop;
+}
+
+.login .forgot-pasword {
+  display: flex;
+  justify-content: end;
+}
+
+.box-alert {
+  position: fixed;
+  top: 80px;
+  right: 50px;
+  width: 300px;
+  height: 50px;
+  z-index: 999;
+}
